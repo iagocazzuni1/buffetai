@@ -1,0 +1,38 @@
+# Segredos e variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# PDFs de releases (dados financeiros de terceiros)
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+.Python
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak

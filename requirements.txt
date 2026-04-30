@@ -1,0 +1,7 @@
+streamlit>=1.32.0
+openai>=1.30.0
+pdfplumber>=0.10.3
+pandas>=2.2.0
+plotly>=5.20.0
+python-dotenv>=1.0.1
+yfinance>=0.2.38
